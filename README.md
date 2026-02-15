@@ -38,6 +38,16 @@ app/
 
 ### Running the Simulation
 
+#### Option A: Using Pre-built Docker Image
+```bash
+# Pull from GitHub Container Registry
+docker pull ghcr.io/shreyas-gn/transaction-simulator:latest
+
+# Run with docker-compose (recommended)
+docker compose up -d
+```
+
+#### Option B: Build from Source
 1.  **Start the Stack**
     ```bash
     docker compose up --build
