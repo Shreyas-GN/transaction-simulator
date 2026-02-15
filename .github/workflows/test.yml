@@ -38,6 +38,12 @@ jobs:
         python -m pip install --upgrade pip
         pip install -r requirements.txt
 
+    - name: Create database tables
+      env:
+        DATABASE_URL: postgresql://postgres:postgres@localhost:5432/tx_simulator
+      run: |
+        python -c "from app.database import Base, engine; Base.metadata.create_all(bind=engine)"
+
     - name: Run tests
       env:
         DATABASE_URL: postgresql://postgres:postgres@localhost:5432/tx_simulator
