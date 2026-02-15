@@ -1,5 +1,7 @@
 # Transaction Consistency Simulator
 
+[![Tests](https://github.com/Shreyas-GN/transaction-simulator/actions/workflows/test.yml/badge.svg)](https://github.com/Shreyas-GN/transaction-simulator/actions/workflows/test.yml)
+
 **An engineering exploration into ACID compliance and concurrency control.**
 
 ---
