@@ -1,0 +1,4 @@
+Integrity Check Failed!
+Metrics: {'attempted': 50, 'successful': 50, 'failed': 0, 'duration': 0.3969, 'errors_sample': []}
+Discrepancy: {'from': 26.0, 'to': -26.0}
+Balances: {'initial': {'from': 1000.0, 'to': 1000.0}, 'final_actual': {'from': 976.0, 'to': 1024.0}, 'final_expected': {'from': 950.0, 'to': 1050.0}}
